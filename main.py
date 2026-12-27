@@ -2,6 +2,7 @@
 
 import pathlib
 
+# One excuse, three disasters: the alarm, the keys, and the cold toast.
 EXCUSE = (
     "Monday ate my alarm, hid my keys in yesterday's jeans, "
     "and now I'm locked out holding cold toast like it can testify."
